@@ -6,7 +6,7 @@ Tested support on different browsers and devises:
 Linux
 -----
 * Chromium v34 (Arch): OK
-* Firefox v28 (Arch): OK
+* Firefox v29 (Arch): OK
 
 
 Windows
